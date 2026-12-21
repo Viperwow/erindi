@@ -95,6 +95,7 @@ Erindi is a work in progress. This list tracks what exists and what comes next.
 - [ ] **Speaking in the bubble.** No speech plays in the background unseen: while an agent speaks, the bubble stays up for the whole reply. It shows the agent's icon, the voice name, the answer text and bars that follow the audio.
 - [ ] **Redesign.** Modern look, dark by default, with accent colors.
 - [ ] **Themes.** Light, dark and system modes, with main colors set as hex codes.
+- [ ] **Native UI on GPUI.** Move the window and the overlay from the Tauri WebView and Preact to GPUI, the Rust UI framework behind the Zed editor, as Anarlog is doing. Anarlog reports a macOS cold launch of 249 ms instead of 4.4 s and 52 MiB of idle memory instead of 985 MiB. Start with the overlay bubble as a separate proof of concept next to the current UI, and switch only once it matches on Windows and macOS: tray, global hotkeys, text input, accessibility and localization. GPUI is pinned to a Zed commit and needs a newer Rust toolchain, so it gets its own workspace. The Redesign and Themes items can land on GPUI instead of being built twice.
 - [x] **Dictionary tab.** Move the dictionary to its own tab; the main page keeps only what matters most.
 - [x] **Branding.** The name shows once, in the window title and the sidebar header.
 - [x] **Logo.** Three normal-distribution peaks in the aurora stage colors: green, orange and blue with lilac joins.
